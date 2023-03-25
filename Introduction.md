@@ -1,6 +1,6 @@
 SIMON is an electronic game that was first introduced in the United States in 1978 by Milton Bradley. It is a memory game that requires players to remember and reproduce a sequence of colors and sounds played by the game. The game is designed to be played solo or with multiple players taking turns to reproduce the sequence.
 
-![](https://upload.wikimedia.org/wikipedia/commons/c/cd/Simon_Electronic_Game.jpg | width=100)
+![](https://upload.wikimedia.org/wikipedia/commons/c/cd/Simon_Electronic_Game.jpg)
 
 History of SIMON Game:
 

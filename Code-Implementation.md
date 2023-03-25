@@ -6,24 +6,7 @@ The SIMON game was implemented using the following technologies:
 ## Project Structure
 The project consists of the following files and directories:
 
-├── src/
-│   ├── components/
-│   │   ├── ColorBoard.js
-│   │   ├── ColorCard.js
-│   │   ├── Footer.js
-│   │   ├── Header.js
-│   │   └── NewGameButton.js
-│   ├── context/
-│   │   └── SimonContext.js
-│   ├── reducer/
-│   │   └── SimonReducer.js
-│   ├── utilities/
-│   │   └── utilities.js
-│   └── App.js
-├── public/
-├── package.json
-├── README.md
-└── .gitignore
+<img src='https://res.cloudinary.com/dhr35jlbz/image/upload/v1679735038/github/Screenshot_2566-03-25_at_16.03.19_omlzpr.png' />
 
 * The src/components directory contains all the React components used to create the game's user interface.
 * The src/context directory contains the SimonContext provider that manages the game's state using the useReducer hook.

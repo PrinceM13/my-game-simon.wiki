@@ -1,1 +1,0 @@
-Welcome to my mini game project called SIMON

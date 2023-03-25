@@ -7,7 +7,7 @@ The SIMON game was implemented using the following technologies:
 The project consists of the following files and directories:
 
 <div>
-`├── src/ \n
+├── src/ \n
 │   ├── components/ \n
 │   │   ├── ColorBoard.js
 │   │   ├── ColorCard.js
@@ -24,7 +24,7 @@ The project consists of the following files and directories:
 ├── public/
 ├── package.json
 ├── README.md
-└── .gitignore`
+└── .gitignore
 </div>
 
 * The src/components directory contains all the React components used to create the game's user interface.

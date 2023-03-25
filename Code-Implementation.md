@@ -6,7 +6,7 @@ The SIMON game was implemented using the following technologies:
 ## Project Structure
 The project consists of the following files and directories:
 
-<div>
+<div style={{ wordWrap: 'break-word' }}>
 ├── src/ \n
 │   ├── components/ \n
 │   │   ├── ColorBoard.js

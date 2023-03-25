@@ -2,6 +2,7 @@ SIMON is an electronic game that was first introduced in the United States in 19
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Simon_Electronic_Game.jpg" width="400">
 
+
 History of SIMON Game:
 
 SIMON was invented by Ralph H. Baer and Howard J. Morrison, both engineers at Sanders Associates, a defense contractor. Baer and Morrison had previously worked on developing the first home video game console, the Magnavox Odyssey, in the early 1970s. They came up with the idea for SIMON while brainstorming ideas for new electronic games.
